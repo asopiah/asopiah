@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Sopia Alfred — Senior Backend Engineer and Engineering Lead">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.55" stop-color="#0E1627"/>
+      <stop offset="1" stop-color="#0A1A1E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <!-- faint grid texture -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="90" x2="1280" y2="90"/>
+    <line x1="0" y1="270" x2="1280" y2="270"/>
+    <line x1="960" y1="0" x2="960" y2="360"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="96" y="92" fill="#5EEAD4" font-size="20" letter-spacing="6" font-weight="600">SOPIA ALFRED</text>
+
+    <text x="94" y="176" fill="#F8FAFC" font-size="64" font-weight="800" letter-spacing="-1">Senior Backend Engineer</text>
+    <text x="96" y="232" fill="#CBD5E1" font-size="34" font-weight="500">Engineering Lead &#183; Fintech &amp; Distributed Systems</text>
+
+    <rect x="98" y="262" width="118" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="98" y="316" fill="#94A3B8" font-size="21" font-weight="400">Nairobi, Kenya &#160;&#8226;&#160; 8+ years building financial, payment &amp; compliance platforms</text>
+  </g>
+</svg>
