@@ -17,12 +17,7 @@ Based in Nairobi, Kenya. Working across **Go**, **Kotlin**, **Java / Spring**, *
 ### 🛡️ &nbsp;Wazi — Privacy-First Caller ID &amp; Phone Protection
 *Founder &amp; sole engineer · live on Google Play · source private*
 
-A caller-identification and phone-protection platform: it identifies unknown callers, screens and categorises SMS, filters spam and scam threats, and manages calls — working offline, on-device. I own it end to end, from the Android client through to the backend and cloud infrastructure.
-
-**Stack** — Kotlin · Jetpack Compose · Go · PostgreSQL · Google Cloud (Cloud Run)
-**Scope** — Android app, Go API, server-driven feature flags, release engineering, analytics and on-device testing
-**In production** — real-time caller identification and SMS screening, working offline on-device, backed by a Go service on Google Cloud Run with server-driven feature flags and automated releases
-➜ **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.wazi.app)** &nbsp;·&nbsp; **[waziapp.co.ke](https://waziapp.co.ke)**
+Wazi tells you who's calling before you pick up, keeps spam and scam calls and texts out of your day, and turns a noisy SMS inbox into something readable — all working offline, on the phone itself. I built and run the whole product end to end: the Android app, the Go backend on Cloud Run, the release pipeline, and the analytics behind it.
 
 <p align="center">
   <img src="./assets/wazi/caller-id.png" alt="Wazi identifying a verified business caller" width="200" />
@@ -33,34 +28,41 @@ A caller-identification and phone-protection platform: it identifies unknown cal
   &nbsp;
   <img src="./assets/wazi/focus-shield.png" alt="Wazi Focus Shield SMS rules" width="200" />
 </p>
-<p align="center"><sub>Verified business caller ID&nbsp; ·&nbsp; spam &amp; scam blocking&nbsp; ·&nbsp; call management&nbsp; ·&nbsp; Focus Shield SMS rules</sub></p>
 
-> The app and website are public; the source is private. Happy to walk through the architecture on request.
+<p align="center"><sub>Verified business caller ID&nbsp;&nbsp;·&nbsp;&nbsp;spam &amp; scam blocking&nbsp;&nbsp;·&nbsp;&nbsp;call management&nbsp;&nbsp;·&nbsp;&nbsp;Focus Shield SMS rules</sub></p>
+
+**Built with** &nbsp;Kotlin · Jetpack Compose · Go · PostgreSQL · Google Cloud (Cloud Run)
+
+➜ &nbsp;**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.wazi.app)** &nbsp;·&nbsp; **[waziapp.co.ke](https://waziapp.co.ke)**
+
+> The app and website are public; the source is private — happy to walk through the architecture on request.
 
 ### 🏦 &nbsp;Fineract ↔ ERP Integration Service
 *Open source · Python &amp; Java*
 
 A reliable integration between **Apache Fineract** (core banking) and an ERP's general ledger, built around the failure cases that actually break financial systems. A single integration service enforces **idempotency**, runs each operation through an explicit **state machine**, and adds **background recovery** and **reconciliation** so the books stay balanced even when requests are duplicated, time out, race each other, or fail mid-way. Includes a patch to Fineract giving GL accounts ERP-owned external ids (idempotent creates, `409` on genuine conflicts, correct under concurrency) and a full suite of fault-injection simulations as evidence.
 
-**Stack** — Python / FastAPI · Java (Apache Fineract 1.15.0) · PostgreSQL · Docker Compose
-**Demonstrates** — idempotency &amp; exactly-once effects · state-machine orchestration · reconciliation · recovery sweeps · concurrency correctness
-➜ **[github.com/asopiah/fineract-erp-integration](https://github.com/asopiah/fineract-erp-integration)**
+**Built with** &nbsp;Python / FastAPI · Java (Apache Fineract 1.15.0) · PostgreSQL · Docker Compose
+
+➜ &nbsp;**[github.com/asopiah/fineract-erp-integration](https://github.com/asopiah/fineract-erp-integration)**
 
 ### 🌐 &nbsp;Full-Stack GraphQL Service &amp; Client
 *Open source · Spring Boot 3 + Angular 16*
 
 A full-stack application exposing a **GraphQL** API over Spring Boot 3 with an Angular 16 client, wired together and runnable end-to-end via Docker Compose. Tested with JUnit 5, Mockito and WireMock for isolated, repeatable service tests.
 
-**Stack** — Java 17 · Spring Boot 3 · GraphQL · Angular 16 · Docker · JUnit 5 / Mockito / WireMock
-➜ Backend **[starwars-graphql-service](https://github.com/asopiah/starwars-graphql-service)** &nbsp;·&nbsp; Orchestration **[sov-tech-assignment](https://github.com/asopiah/sov-tech-assignment)** &nbsp;·&nbsp; Client **[starwars-service-client](https://github.com/asopiah/starwars-service-client)**
+**Built with** &nbsp;Java 17 · Spring Boot 3 · GraphQL · Angular 16 · Docker · JUnit 5 / Mockito / WireMock
+
+➜ &nbsp;Backend **[starwars-graphql-service](https://github.com/asopiah/starwars-graphql-service)** &nbsp;·&nbsp; Orchestration **[sov-tech-assignment](https://github.com/asopiah/sov-tech-assignment)** &nbsp;·&nbsp; Client **[starwars-service-client](https://github.com/asopiah/starwars-service-client)**
 
 ### 💳 &nbsp;Equity Bank Eazzy API Integration
 *Open source · PHP*
 
 A clean reference integration against **Equity Bank's Eazzy API** — merchant-to-account transfers (Equity and other banks) and airtime purchase across mobile networks — showing OAuth token handling and the payment-call flow in plain PHP that's easy to port into any framework.
 
-**Stack** — PHP · OAuth2 · Equity Eazzy API
-➜ **[github.com/asopiah/Equity_Bank_Eazzy_API](https://github.com/asopiah/Equity_Bank_Eazzy_API)**
+**Built with** &nbsp;PHP · OAuth2 · Equity Eazzy API
+
+➜ &nbsp;**[github.com/asopiah/Equity_Bank_Eazzy_API](https://github.com/asopiah/Equity_Bank_Eazzy_API)**
 
 ---
 
@@ -103,8 +105,6 @@ A clean reference integration against **Equity Bank's Eazzy API** — merchant-t
 | **Cloud &amp; Infra** | Google Cloud (Cloud Run) · AWS · Docker &amp; Compose · GitHub Actions / CI-CD |
 | **Platforms &amp; Domains** | Apache Fineract (core banking) · Payments · KYC / eKYC &amp; identity · Compliance &amp; regulatory reporting · Caller ID / telephony |
 | **Practices &amp; Testing** | Idempotency &amp; recovery · Reconciliation · Observability · Async / event-driven design · JUnit · Mockito · WireMock |
-
-➜ For the full technology breakdown and detailed project history, see my **[résumé / CV](https://drive.google.com/file/d/1is7ryRFzdIIayyqj0sen5enj-5ovq7zU/view?usp=drive_link)**.
 
 ---
 
