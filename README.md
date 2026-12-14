@@ -2,42 +2,25 @@
 
 <img src="./assets/banner.svg" alt="Alfred Sopia — Senior Backend Engineer · Engineering Lead · Fintech & Distributed Systems" width="100%" />
 
+<br/>
+
+**Backend systems for banking, payments &amp; compliance — built to stay correct when things fail.**
+
+[![Wazi — Live on Google Play](https://img.shields.io/badge/Wazi-Live_on_Google_Play-20B2AA?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.wazi.app)
+&nbsp;
+[![Explore my code on GitHub](https://img.shields.io/badge/Explore_my_code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asopiah?tab=repositories)
+
 </div>
 
-```go
-package main
+<br/>
 
-// whoami — in the language I reach for most.
-type Engineer struct {
-	Name    string
-	Role    string
-	Based   string
-	Years   int
-	Domains []string
-	Values  []string
-}
+I build and lead the backend behind banking, payments and compliance products — systems that must stay correct when requests duplicate, time out, race each other or fail half-way. Over **8+ years** I've delivered core-banking integrations, cross-border payments, KYC &amp; identity, and high-throughput asynchronous processing for **Woolworths Financial Services**, **Zepz (Sendwave / WorldRemit)**, **Safaricom** and **Equity Group** — and I design, build and ship my own product, **Wazi**, to real users on Google Play.
 
-func main() {
-	me := Engineer{
-		Name:    "Alfred Sopia",
-		Role:    "Senior Backend Engineer · Engineering Lead",
-		Based:   "Nairobi, Kenya",
-		Years:   8,
-		Domains: []string{"fintech", "payments", "banking", "compliance", "identity"},
-		Values:  []string{"correct under failure", "additive contracts", "evidence over assertion"},
-	}
-
-	build(me) // from the first architecture decision through to production
-}
-```
-
-I build and lead the backend systems behind banking, payments and compliance products — the kind that must stay correct when requests duplicate, time out, arrive at once or fail half-way. Over **8+ years** I've worked across core banking integrations, cross-border payments, KYC and identity, and high-throughput asynchronous processing, for organisations including **Woolworths Financial Services**, **Zepz (Sendwave / WorldRemit)**, **Safaricom** and **Equity Group** — and I ship my own product, **Wazi**, to real users on Google Play.
-
-What I care about: reliable contracts, recoverable systems, and evidence over assertion — and taking a product from the first architecture decision all the way to something people depend on in production.
+What I optimise for: reliable contracts, recoverable systems, and evidence over assertion — and taking a product from the first architecture decision all the way to something people depend on in production.
 
 <div align="center">
 
-**Go · Kotlin · Java / Spring · Python · PostgreSQL** &nbsp;·&nbsp; Nairobi, Kenya 🇰🇪
+**Java / Spring · Kotlin · Python · PostgreSQL · Go** &nbsp;&nbsp;·&nbsp;&nbsp; Nairobi, Kenya 🇰🇪
 
 </div>
 
@@ -64,18 +47,18 @@ Wazi tells you who's calling before you pick up, keeps spam and scam calls and t
 
 <p align="center"><sub>Verified caller ID&nbsp;&nbsp;·&nbsp;&nbsp;identified call log&nbsp;&nbsp;·&nbsp;&nbsp;branded &amp; sorted business SMS&nbsp;&nbsp;·&nbsp;&nbsp;spam &amp; scam blocking&nbsp;&nbsp;·&nbsp;&nbsp;Focus Shield</sub></p>
 
-**Built with** &nbsp;Kotlin · Jetpack Compose · Go · PostgreSQL
+**Built with** &nbsp;Kotlin · Jetpack Compose · PostgreSQL · Go
 
 ➜ &nbsp;**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.wazi.app)** &nbsp;·&nbsp; **[waziapp.co.ke](https://waziapp.co.ke)**
 
 > The app and website are public; the source is private — happy to walk through the architecture on request.
 
 ### 🏦 &nbsp;Fineract ↔ ERP Integration Service
-*Open source · Python &amp; Java*
+*Open source · reliability-first core-banking integration*
 
 A reliable integration between **Apache Fineract** (core banking) and an ERP's general ledger, built around the failure cases that actually break financial systems. A single integration service enforces **idempotency**, runs each operation through an explicit **state machine**, and adds **background recovery** and **reconciliation** so the books stay balanced even when requests are duplicated, time out, race each other, or fail mid-way. It ships with a patch to Fineract giving GL accounts ERP-owned external ids (idempotent creates, `409` on genuine conflicts, correct under concurrency) and a full suite of fault-injection simulations as evidence.
 
-**Built with** &nbsp;Python / FastAPI · Java (Apache Fineract 1.15.0) · PostgreSQL · Docker Compose
+**Built with** &nbsp;Java (Apache Fineract 1.15.0) · Python / FastAPI · PostgreSQL · Docker Compose
 
 ➜ &nbsp;**[github.com/asopiah/fineract-erp-integration](https://github.com/asopiah/fineract-erp-integration)**
 
@@ -89,7 +72,7 @@ A full-stack application exposing a **GraphQL** API over Spring Boot 3 with an A
 ➜ &nbsp;Backend **[starwars-graphql-service](https://github.com/asopiah/starwars-graphql-service)** &nbsp;·&nbsp; Orchestration **[sov-tech-assignment](https://github.com/asopiah/sov-tech-assignment)** &nbsp;·&nbsp; Client **[starwars-service-client](https://github.com/asopiah/starwars-service-client)**
 
 ### 💳 &nbsp;Equity Bank Eazzy API Integration
-*Open source · PHP*
+*Open source · payments integration*
 
 A clean reference integration against **Equity Bank's Eazzy API** — merchant-to-account transfers (Equity and other banks) and airtime purchase across mobile networks — showing OAuth token handling and the payment-call flow in plain PHP that's easy to port into any framework.
 
@@ -135,7 +118,7 @@ A clean reference integration against **Equity Bank's Eazzy API** — merchant-t
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | Kotlin · Java · Python · PHP · TypeScript · Dart · Shell · Go |
+| **Languages** | Java · Kotlin · Python · PHP · TypeScript · Dart · Shell · Go |
 | **Backend &amp; APIs** | Spring Boot · Spring Cloud · FastAPI · GraphQL · REST · OAuth2 / JWT · Hibernate / JPA · Laravel · Angular |
 | **Data &amp; Messaging** | PostgreSQL · MySQL · Redis · H2 · Apache Kafka |
 | **Mobile** | Android · Jetpack Compose · Flutter |
@@ -168,6 +151,8 @@ I'm open to **Engineering Lead** &amp; **senior backend** roles.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE)
 -->
 
-<sub>Built with Go, Kotlin and a bias for systems that stay correct when things fail.</sub>
+<br/>
+
+<sub>Reliable backend systems, from the first architecture decision through to production.</sub>
 
 </div>
