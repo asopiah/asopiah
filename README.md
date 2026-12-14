@@ -21,6 +21,7 @@ A caller-identification and phone-protection platform: it identifies unknown cal
 
 **Stack** — Kotlin · Jetpack Compose · Go · PostgreSQL · Google Cloud (Cloud Run)
 **Scope** — Android app, Go API, server-driven feature flags, release engineering, analytics and on-device testing
+**In production** — real-time caller identification and SMS screening, working offline on-device, backed by a Go service on Google Cloud Run with server-driven feature flags and automated releases
 ➜ **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.wazi.app)** &nbsp;·&nbsp; **[waziapp.co.ke](https://waziapp.co.ke)**
 
 <p align="center">
