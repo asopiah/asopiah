@@ -22,6 +22,18 @@ A caller-identification and phone-protection platform: it identifies unknown cal
 **Stack** — Kotlin · Jetpack Compose · Go · PostgreSQL · Google Cloud (Cloud Run)
 **Scope** — Android app, Go API, server-driven feature flags, release engineering, analytics and on-device testing
 ➜ **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.wazi.app)** &nbsp;·&nbsp; **[waziapp.co.ke](https://waziapp.co.ke)**
+
+<p align="center">
+  <img src="./assets/wazi/caller-id.png" alt="Wazi identifying a verified business caller" width="200" />
+  &nbsp;
+  <img src="./assets/wazi/spam-block.png" alt="Wazi blocking a spam / scam call" width="200" />
+  &nbsp;
+  <img src="./assets/wazi/active-call.png" alt="Wazi active-call screen" width="200" />
+  &nbsp;
+  <img src="./assets/wazi/focus-shield.png" alt="Wazi Focus Shield SMS rules" width="200" />
+</p>
+<p align="center"><sub>Verified business caller ID&nbsp; ·&nbsp; spam &amp; scam blocking&nbsp; ·&nbsp; call management&nbsp; ·&nbsp; Focus Shield SMS rules</sub></p>
+
 > The app and website are public; the source is private. Happy to walk through the architecture on request.
 
 ### 🏦 &nbsp;Fineract ↔ ERP Integration Service
@@ -69,7 +81,7 @@ A clean reference integration against **Equity Bank's Eazzy API** — merchant-t
 
 ### Safaricom
 **Digital platforms · onboarding, identity &amp; asynchronous processing**
-- Contributed to **electronic KYC (eKYC)** and identity-verification flows that are live in production — including [customer KYC upload](https://myaccount.safaricom.co.ke/account/kyc-upload) and [dealer KYC](https://myaccount.safaricom.co.ke/dealer-kyc).
+- Contributed to **electronic KYC (eKYC)** and identity-verification flows running in production — covering both customer KYC capture and dealer KYC onboarding.
 - Worked on digital platforms covering **customer onboarding**, **identity verification** and **KYC**, with **Kafka-based asynchronous processing**.
 - Improved **bulk subscriber registration processing** — approximately **30% better processing efficiency** and **~70% higher throughput**.
 
@@ -83,12 +95,15 @@ A clean reference integration against **Equity Bank's Eazzy API** — merchant-t
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | Go · Kotlin · Java · Python · PHP · TypeScript |
-| **Backend &amp; APIs** | Spring Boot · FastAPI · GraphQL · REST · OAuth2 · Laravel |
-| **Data &amp; Messaging** | PostgreSQL · Redis · Kafka · MySQL |
-| **Cloud &amp; Infra** | Google Cloud (Cloud Run) · AWS · Docker &amp; Compose · CI/CD |
-| **Domains** | Core banking · Payments · KYC &amp; identity · Compliance &amp; regulatory reporting · Caller ID / telephony |
-| **Practices** | Idempotency &amp; recovery · Reconciliation · Observability · Async / event-driven design · Testing (JUnit, Mockito, WireMock) |
+| **Languages** | Kotlin · Java · Python · PHP · TypeScript · Dart · Shell · Go |
+| **Backend &amp; APIs** | Spring Boot · Spring Cloud · FastAPI · GraphQL · REST · OAuth2 / JWT · Hibernate / JPA · Laravel · Angular |
+| **Data &amp; Messaging** | PostgreSQL · MySQL · Redis · H2 · Apache Kafka |
+| **Mobile** | Android · Jetpack Compose · Flutter |
+| **Cloud &amp; Infra** | Google Cloud (Cloud Run) · AWS · Docker &amp; Compose · GitHub Actions / CI-CD |
+| **Platforms &amp; Domains** | Apache Fineract (core banking) · Payments · KYC / eKYC &amp; identity · Compliance &amp; regulatory reporting · Caller ID / telephony |
+| **Practices &amp; Testing** | Idempotency &amp; recovery · Reconciliation · Observability · Async / event-driven design · JUnit · Mockito · WireMock |
+
+➜ For the full technology breakdown and detailed project history, see my **[résumé / CV](https://drive.google.com/file/d/1is7ryRFzdIIayyqj0sen5enj-5ovq7zU/view?usp=drive_link)**.
 
 ---
 
