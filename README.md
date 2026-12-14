@@ -15,13 +15,14 @@ Based in Nairobi, Kenya. Working across **Go**, **Kotlin**, **Java / Spring**, *
 ## Featured Work
 
 ### 🛡️ &nbsp;Wazi — Privacy-First Caller ID &amp; Phone Protection
-*Founder &amp; sole engineer · in production, serving real users · source private*
+*Founder &amp; sole engineer · live on Google Play · source private*
 
-A caller-identification and phone-protection platform for the East African market: it identifies unknown callers, screens and categorises SMS, filters spam and scam threats, and manages calls — working offline across Safaricom and Airtel networks. I own it end to end, from the Android client through to the backend and cloud infrastructure.
+A caller-identification and phone-protection platform: it identifies unknown callers, screens and categorises SMS, filters spam and scam threats, and manages calls — working offline, on-device. I own it end to end, from the Android client through to the backend and cloud infrastructure.
 
 **Stack** — Kotlin · Jetpack Compose · Go · PostgreSQL · Google Cloud (Cloud Run)
 **Scope** — Android app, Go API, server-driven feature flags, release engineering, analytics and on-device testing
-> Proprietary product — the source is private, so there is no public link here. Happy to walk through the architecture on request.
+➜ **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.wazi.app)** &nbsp;·&nbsp; **[waziapp.co.ke](https://waziapp.co.ke)**
+> The app and website are public; the source is private. Happy to walk through the architecture on request.
 
 ### 🏦 &nbsp;Fineract ↔ ERP Integration Service
 *Open source · Python &amp; Java*
@@ -52,7 +53,7 @@ A clean reference integration against **Equity Bank's Eazzy API** — merchant-t
 
 ## Professional Experience
 
-> The work below is proprietary and closed-source; it's described here as experience, not as public code.
+> **A note on what's linkable:** most systems I've contributed to are proprietary. Where I can, I link the **live product** I helped build — but I don't own or have access to its source code. The sections below describe my contributions as experience, not as public code.
 
 ### Woolworths Financial Services — via YoYo Group
 **Backend engineering · financial services &amp; banking integrations**
@@ -68,6 +69,7 @@ A clean reference integration against **Equity Bank's Eazzy API** — merchant-t
 
 ### Safaricom
 **Digital platforms · onboarding, identity &amp; asynchronous processing**
+- Contributed to **electronic KYC (eKYC)** and identity-verification flows that are live in production — including [customer KYC upload](https://myaccount.safaricom.co.ke/account/kyc-upload) and [dealer KYC](https://myaccount.safaricom.co.ke/dealer-kyc).
 - Worked on digital platforms covering **customer onboarding**, **identity verification** and **KYC**, with **Kafka-based asynchronous processing**.
 - Improved **bulk subscriber registration processing** — approximately **30% better processing efficiency** and **~70% higher throughput**.
 
